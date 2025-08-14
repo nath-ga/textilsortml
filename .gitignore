@@ -1,0 +1,21 @@
+# .gitignore
+
+data/raw-images/
+*.csv
+*.env
+*.sqlite
+*.db
+*.DS_Store
+__pycache__/
+
+experiments/
+
+# Temporäre Dateien
+*.log
+*.tmp
+log.md
+
+# IDE- und Systemdateien
+.vscode/
+.DS_Store
+Thumbs.db

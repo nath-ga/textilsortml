@@ -1,0 +1,8 @@
+{"image_path": "data/images\\web_rock_02.jpg", "label": "webstoff", "accessory": false, "accessory_type": ""}
+{"image_path": "data/images\\web_jacke_02.jpg", "label": "webstoff", "accessory": false, "accessory_type": ""}
+{"image_path": "data/images\\web_schal_01.jpg", "label": "webstoff", "accessory": false, "accessory_type": ""}
+{"image_path": "data/images\\web_hose_07.jpg", "label": "webstoff", "accessory": false, "accessory_type": ""}
+{"image_path": "data/images\\strick_tshirt_10.jpg", "label": "strickstoff", "accessory": false, "accessory_type": ""}
+{"image_path": "data/images\\strick_tshirt_11.jpg", "label": "strickstoff", "accessory": false, "accessory_type": ""}
+{"image_path": "data/images\\strick_tshirt_08.jpg", "label": "strickstoff", "accessory": true, "accessory_type": "knopf"}
+{"image_path": "data/images\\strick_hose_01.jpg", "label": "strickstoff", "accessory": false, "accessory_type": ""}
