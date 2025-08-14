@@ -61,4 +61,55 @@ ResNet18 (Transfer Learning) schwankt, bringt auf diesem Mini-Datensatz keinen Z
 {"image_path": "data/images/strick_pullover_01.jpg", "label": "strickstoff"}
 ```
 
+## Präsentation & Projekt-Slides
+
+Im Ordner [`presentation/`](presentation/) findest du eine komplette Slide-Serie zum Projektverlauf als PNG-Bilder.  
+Die Slides geben einen kompakten Überblick über Ziel, Annotation Guide, Datenaufbereitung, Modellarchitekturen, Ergebnisse und Ausblick.
+
+**Inhalt der Slides:**
+- Überblick & Titel
+- Projektziel & Kontext
+- Datensammlung & Annotation
+- Annotation-Guide & Leitlinien
+- Erste Modelltests & Ergebnisse
+- Architekturvergleich
+- Ausblick & Relevanz
+
+![Projektüberblick](presentation/slide1_textilsortml.png)
+![Projektziel](presentation/slide2_projektziel.png)
+![Annotation](presentation/silde3_annotation.png)
+![Annotation Guide](presentation/slide4_leitlinie.png)
+![Erste Modelltests](presentation/slide5_modelltests.png)
+![Architekturvergleich](presentation/slide6_vergleich.png)
+![Ausblick und Relevanz](presentation/slide7_ausblick.png)
+
+
+## Rechtlicher Hinweis zu den Bilddaten
+
+Die im Repository enthaltenen Demo-Bilder wurden ausschließlich von mir selbst erstellt und stammen aus meinem eigenen Bestand. Sie dienen ausschließlich der Veranschaulichung des Workflows und der Datenstruktur im Rahmen dieses Portfolioprojekts.
+
+**Jegliche weitere Nutzung, Veröffentlichung oder Weiterverarbeitung dieser Bilder – auch auszugsweise – ist nur nach ausdrücklicher, vorheriger Rücksprache mit der Urheberin (Nathalie Gassert) gestattet.**
+
+Für Trainings- und Testzwecke eigener Modelle, kommerzielle oder wissenschaftliche Verwendung sind die Bilder nicht freigegeben. Bei Interesse an einer weitergehenden Nutzung bitte per E-Mail oder GitHub-Kontakt anfragen.
+
+**Hinweis:**  
+Im öffentlichen Repository sind nur kleine Demo-Datensätze enthalten, um den Workflow und die Datenstruktur zu zeigen.  
+Für ein echtes Modelltraining ist ein deutlich größerer, privat gehaltener Datensatz notwendig.  
+Skripte und Trainingscode sind voll lauffähig und können mit eigenen oder erweiterten Daten sofort genutzt werden.
+
+## Lizenz
+
+Datenquellen: OpenStreetMap (ODbL), Open-Meteo (CC BY 4.0). Analysecode: Open Source.
+
+This project is provided under the following terms:
+
+- All **non-code content** (texts, project idea, images, visualizations) is licensed under **CC BY-NC 4.0**  
+  → https://creativecommons.org/licenses/by-nc/4.0/
+
+- The **source code** is free to use and adapt for **non-commercial purposes**, with attribution.  
+  Commercial use requires permission: [your email]
+
+© 2025 Nathalie Gassert
+
+[![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC--BY--NC%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc/4.0/)
 
