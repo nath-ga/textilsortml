@@ -99,8 +99,6 @@ Skripte und Trainingscode sind voll lauffähig und können mit eigenen oder erwe
 
 ## Lizenz
 
-Datenquellen: OpenStreetMap (ODbL), Open-Meteo (CC BY 4.0). Analysecode: Open Source.
-
 This project is provided under the following terms:
 
 - All **non-code content** (texts, project idea, images, visualizations) is licensed under **CC BY-NC 4.0**  
